@@ -2,6 +2,8 @@
 Open Platform for Robotic Services (OPRoS) is a robot software platform including IDE and simulator. 
 It works in Windows, Linux, and experimentally it was tested in Android, iOS, Embedded Windows, Embedded Linux, QNX, Xenomai. 
 
+OPRoS has LGPL (GNU Lesser General Public License) and Individual Commercial License. 
+
 These distribution packages have OPRoS Execution Engines and eclipsed based IDE including example components.
 ### [OPRoS2.1.0](https://sourceforge.net/projects/oprosdistributionpackage20/files/) Binary
 * OPRoS Brill 1.0 with eclipse RCP of OPRoS IDE
@@ -15,3 +17,10 @@ These distribution packages have OPRoS Execution Engines and eclipsed based IDE 
 * opros_Bril1_1.1.0-alpha
 
 *[How to compile OPRoS Brill 1.0.0.0 version for your compiler using CMake](https://sourceforge.net/p/oprosdistributionpackage20/wiki/Home/)
+
+### OPRoS Components
+* [OPRoS v1.1 Component Source Code](https://github.com/opros-wiki/OPRoS_v1.1_Components/tree/master/Component)
+* [OPRoS v1.0 Component Source Code](https://github.com/opros-wiki/OPRoS_v1_Components/tree/master/Components)
+
+### Contact
+* hspark(@)kangwon(.)ac(.)kr / saint(@)etri(.)re(.)kr / opros(.)contact(@)gmail(.)com
