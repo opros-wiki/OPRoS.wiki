@@ -3,10 +3,15 @@ Open Platform for Robotic Services (OPRoS) is a robot software platform includin
 It works in Windows, Linux, and experimentally it was tested in Android, iOS, Embedded Windows, Embedded Linux, QNX, Xenomai. 
 
 These distribution packages have OPRoS Execution Engines and eclipsed based IDE including example components.
-
-*Prerequisite Programs: Oracle JAVA SDK 6.0 above, CMake, VS 2008/2010 redistribution packages (for Window users)
-
+### [OPRoS2.1.0](https://sourceforge.net/projects/oprosdistributionpackage20/files/) Binary
 *[OPRoS2.1.0](https://sourceforge.net/projects/oprosdistributionpackage20/files/) Brill 1.0 with eclipse RCP of OPRoS IDE
-
+*Prerequisite Programs: Oracle JAVA SDK 6.0 above, Visual Studio or g++ 4.8 above
+*OPRoS_IDE_v2.1.3_Windows(20160827)-VS2015.zip : VS2015 redistribution package required
+*OPRoS_IDE_v2.1.2_Windows(20160827)-VS2013.zip
+*OPRoS_IDE_v2.1.3_Linux_x86_20160808.zip
+*OPRoS_IDE_v2.1.1_Linux_x64_20150828.zip
+### [OPRoS2.1.0](https://sourceforge.net/projects/oprosdistributionpackage20/files/) Source code
+*Prerequisite Programs: Oracle JAVA SDK 6.0 above, CMake 3.9 above, Visual Studio or g++ 4.8 above
+*opros_Bril1_1.1.0-alpha
 
 *[How to compile OPRoS Brill 1.0.0.0 version for your compiler using CMake](https://sourceforge.net/p/oprosdistributionpackage20/wiki/Home/)
