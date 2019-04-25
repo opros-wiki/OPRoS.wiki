@@ -18,6 +18,13 @@ These distribution packages have OPRoS Execution Engines and eclipsed based IDE 
 
 *[How to compile OPRoS Brill 1.0.0.0 version for your compiler using CMake](https://sourceforge.net/p/oprosdistributionpackage20/wiki/Home/)
 
+### [OPRoS2.1.0](https://sourceforge.net/projects/oprosdistributionpackage20/files/) Tutorial
+* OPRoSTutorial2014-01ComponentDevelopment_ENG_Brill.pdf
+* OPRoSTutorial2014-02PropertyAndMonitoringVariable_ENG_Brill.pdf
+* OPRoSTutorial2014-03UsingEventPort_ENG_Brill.pdf
+* OPRoSTutorial2014-04UsingDataPort_ENG_Brill.pdf
+* OPRoSTutorial2014-05UsingServicePort_ENG_Brill.pdf
+
 ### OPRoS Components
 * [OPRoS v1.1 Component Source Code](https://github.com/opros-wiki/OPRoS_v1.1_Components/tree/master/Component)
 * [OPRoS v1.0 Component Source Code](https://github.com/opros-wiki/OPRoS_v1_Components/tree/master/Components)
